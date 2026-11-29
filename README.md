@@ -12,7 +12,7 @@ I build live production systems: AVL, networks, firmware and the automation that
 
 ### Tools I reach for
 
-**Firmware:** C/C++ · STM32 · ESP32 · RP2040 · RP2350 · ESP-IDF · PlatformIO · ESPHome
+**Firmware:** C/C++ · STM32 · ESP32 · RP2040 · RP2350 · ESP-IDF · PlatformIO · ESPHome  
 **Wireless:** Wi-Fi · BLE · LoRa · ESP-NOW · ESP-WIFI-MESH  
 **Hardware:** KiCad · FreeCAD · Blender · Bambu Studio  
 **Software:** TypeScript · Python · Node.js · Swift and SwiftUI · Bash · Astro  
