@@ -3,8 +3,6 @@
   <img alt="Elliot Matson" src="assets/wordmark-light.svg" height="42">
 </picture>
 
-### I make lights do things.
-
 I build live production systems: AVL, networks, firmware and the automation that ties them together.
 
 - By day I'm the Associate Director of Technical Operations at Grace Bible Church in Bryan/College Station, Texas.
